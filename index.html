@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anandha Vadhani M – Portfolio</title>
+ 
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500&family=Playfair+Display:ital,wght@0,700;0,900;1,700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+ 
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+ 
+<div id="cur-dot"></div>
+<div id="cur-ring"></div>
+<canvas id="pcv"></canvas>
+<div class="blob b1"></div>
+<div class="blob b2"></div>
+<div class="blob b3"></div>
+ 
+<!-- NAV -->
+<nav>
+  <a href="#home" class="nav-logo">AV.</a>
+  <ul class="nav-links" id="navL">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#achievements">Achievements</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="hamburger" id="ham"><span></span><span></span><span></span></div>
+</nav>
+ 
+<!-- HOME -->
+<section id="home">
+  <div class="home-inner">
+    <div class="home-text fi">
+      <h1 class="hname">Anandha<br><span class="gt">Vadhani M</span></h1>
+      <div class="typed-wrap"><span id="ttext"></span><span class="tcur">|</span></div>
+      <p class="bio">Passionate ECE graduate focused on software development, web technologies, and problem-solving.</p>
+      <div class="ichips">
+        <span class="ichip">
+          <svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+          Developer
+        </span>
+        <span class="ichip">
+          <svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M2 12h3M19 12h3M12 2v3M12 19v3"/></svg>
+          ECE Graduate
+        </span>
+        <span class="ichip">
+          <svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+          Problem Solver
+        </span>
+        <span class="ichip">
+          <svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          Tamil Nadu, India
+        </span>
+      </div>
+      <div class="cta" style="margin-top:2.2rem;">
+        <a href="#contact" class="btn-p">Get In Touch</a>
+        <a href="#projects" class="btn-o">View Projects</a>
+        <a href="Anandhavadhani.pdf" download class="btn-o">
+          <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Resume
+        </a>
+      </div>
+      <div class="soc">
+        <a href="mailto:anandhavadhani24@gmail.com" class="socb" title="Email">
+          <svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/anandha-vadhani-200359226" target="_blank" class="socb" title="LinkedIn">
+          <svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="home-av fi" style="transition-delay:.3s;">
+      <div class="av-wrap">
+        <div class="av-in">
+          <div class="av-init">AV</div>
+          <div class="av-tag">ECE · Dev</div>
+        </div>
+        <div class="ob ob1">HTML · CSS · JS</div>
+        <div class="ob ob2">Python · C · SQL</div>
+        <div class="ob ob3">GitHub · REST</div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ABOUT -->
+<section id="about">
+  <div class="fi">
+    <span class="stag">// 01. about</span>
+    <h2 class="section-title">About <span>Me</span></h2>
+    <div class="divider"></div>
+  </div>
+  <div class="ag">
+    <div class="glass ac sl">
+      <p class="albl">Who I Am</p>
+      <p style="color:var(--white);margin-bottom:1.2rem;font-weight:300;">ECE graduate with hands-on experience in 2 real-world projects. Quick learner, self-motivated, and passionate about applying technology to solve real-world problems.</p>
+      <p class="albl">Objective</p>
+      <p style="color:var(--gray);font-size:.95rem;font-weight:300;">Seeking a role to apply technical skills in software development and contribute to organizational growth while continuously learning.</p>
+      <div class="srow">
+        <div class="sbox"><div class="snum">2</div><div class="sdesc">Projects</div></div>
+        <div class="sbox"><div class="snum">3</div><div class="sdesc">Presentations</div></div>
+        <div class="sbox"><div class="snum">7.89</div><div class="sdesc">CGPA</div></div>
+      </div>
+    </div>
+    <div class="glass ac sr">
+      <p class="albl">Degree</p><p class="aval">B.E. in Electronics &amp; Communication Engineering</p>
+      <p class="albl">College</p><p class="aval">Saranathan College of Engineering, Trichy</p>
+      <p class="albl">Graduation Year</p><p class="aval">2025</p>
+      <p class="albl">Location</p><p class="aval">Tamil Nadu, India</p>
+    </div>
+  </div>
+</section>
+ 
+<!-- SKILLS -->
+<section id="skills">
+  <div class="fi">
+    <span class="stag">// 02. skills</span>
+    <h2 class="section-title">Technical <span>Skills</span></h2>
+    <div class="divider"></div>
+  </div>
+ 
+  <p class="scat fi">Languages</p>
+  <div class="sg fi">
+    <div class="glass sc tilt"><div class="tilt-in"><div class="si"><svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg></div><span class="sn">C</span></div></div>
+    <div class="glass sc tilt"><div class="tilt-in"><div class="si"><svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect x="3" y="3" width="8" height="8" rx="1"/><rect x="13" y="3" width="8" height="8" rx="1"/><rect x="3" y="13" width="8" height="8" rx="1"/><path d="M13 17h8M17 13v8"/></svg></div><span class="sn">Python</span></div></div>
+    <div class="glass sc tilt"><div class="tilt-in"><div class="si"><svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3"/></svg></div><span class="sn">SQL</span></div></div>
+  </div>
+ 
+  <p class="scat fi" style="margin-top:2.8rem;">Technologies &amp; Tools</p>
+  <div class="sg fi">
+    <div class="glass sc tilt"><div class="tilt-in"><div class="si"><svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg></div><span class="sn">HTML</span></div></div>
+    <div class="glass sc tilt"><div class="tilt-in"><div class="si"><svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 2l-2 7H3l6 4-2 7 5-4 5 4-2-7 6-4h-7z"/></svg></div><span class="sn">CSS</span></div></div>
+    <div class="glass sc tilt"><div class="tilt-in"><div class="si"><svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10A15.3 15.3 0 0112 2z"/></svg></div><span class="sn">REST API</span></div></div>
+    <div class="glass sc tilt"><div class="tilt-in"><div class="si"><svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 012 2v7M6 9v12"/></svg></div><span class="sn">GitHub</span></div></div>
+    <div class="glass sc tilt"><div class="tilt-in"><div class="si"><svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><span class="sn">VS Code</span></div></div>
+  </div>
+ 
+  <p class="scat fi" style="margin-top:2.8rem;">Soft Skills</p>
+  <div class="sg fi">
+    <div class="glass sc tilt"><div class="tilt-in"><div class="si"><svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></div><span class="sn">Problem Solving</span></div></div>
+    <div class="glass sc tilt"><div class="tilt-in"><div class="si"><svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/></svg></div><span class="sn">Communication</span></div></div>
+    <div class="glass sc tilt"><div class="tilt-in"><div class="si"><svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><span class="sn">Time Management</span></div></div>
+    <div class="glass sc tilt"><div class="tilt-in"><div class="si"><svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg></div><span class="sn">Self-Motivation</span></div></div>
+  </div>
+ 
+  <!-- Skill Bars -->
+  <div class="glass ac fi" style="margin-top:3rem;" id="barParent">
+    <p class="scat" style="margin-bottom:1.5rem;">Proficiency</p>
+    <div class="bar-wrap">
+      <div><div class="bar-lbl"><span>HTML / CSS</span><span>85%</span></div><div class="bar-track"><div class="bar-fill" data-w="85"></div></div></div>
+      <div><div class="bar-lbl"><span>Python</span><span>75%</span></div><div class="bar-track"><div class="bar-fill" data-w="75"></div></div></div>
+      <div><div class="bar-lbl"><span>C</span><span>70%</span></div><div class="bar-track"><div class="bar-fill" data-w="70"></div></div></div>
+      <div><div class="bar-lbl"><span>SQL</span><span>65%</span></div><div class="bar-track"><div class="bar-fill" data-w="65"></div></div></div>
+      <div><div class="bar-lbl"><span>JavaScript</span><span>72%</span></div><div class="bar-track"><div class="bar-fill" data-w="72"></div></div></div>
+    </div>
+  </div>
+</section>
+ 
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="fi">
+    <span class="stag">// 03. projects</span>
+    <h2 class="section-title">My <span>Projects</span></h2>
+    <div class="divider"></div>
+  </div>
+  <div class="pg">
+    <div class="glass pc fi tilt"><div class="tilt-in">
+      <div class="pic"><svg fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 001.95-1.57L23 6H6"/></svg></div>
+      <div class="pnum">01</div>
+      <h3 class="ptit">Smart Shopping Cart</h3>
+      <p class="pdesc">A smart cart with GPS-based real-time tracking, RFID-automated product detection, and a cashless payment system.</p>
+      <div class="hi"><svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>GPS for real-time tracking and navigation</div>
+      <div class="hi"><svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>RFID technology for automated product detection and billing</div>
+      <div class="hi"><svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Cashless payment system</div>
+      <div class="badges"><span class="badge">HTML</span><span class="badge">CSS</span><span class="badge">JavaScript</span></div>
+    </div></div>
+ 
+    <div class="glass pc fi tilt" style="transition-delay:.15s;"><div class="tilt-in">
+      <div class="pic"><svg fill="none" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg></div>
+      <div class="pnum">02</div>
+      <h3 class="ptit">Personal Journal App</h3>
+      <p class="pdesc">A personal journal application to record and manage daily thoughts and experiences with a clean, user-friendly UI.</p>
+      <div class="hi"><svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Record and manage daily thoughts and experiences</div>
+      <div class="hi"><svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>Clean, user-friendly interface</div>
+      <div class="badges"><span class="badge">HTML</span><span class="badge">CSS</span><span class="badge">JavaScript</span></div>
+    </div></div>
+  </div>
+</section>
+ 
+<!-- EDUCATION -->
+<section id="education">
+  <div class="fi">
+    <span class="stag">// 04. education</span>
+    <h2 class="section-title">My <span>Education</span></h2>
+    <div class="divider"></div>
+  </div>
+  <div class="tl fi">
+    <div class="tli">
+      <div class="tldot"></div>
+      <div class="glass tlc">
+        <p class="tly">2021 – 2025</p>
+        <h3 class="tli2">Saranathan College of Engineering, Trichy</h3>
+        <p class="tlco">Bachelor of Engineering – Electronics and Communication Engineering</p>
+        <span class="tlsc">CGPA: 7.89</span>
+      </div>
+    </div>
+    <div class="tli">
+      <div class="tldot"></div>
+      <div class="glass tlc">
+        <p class="tly">2021</p>
+        <h3 class="tli2">BHEL Matriculation Higher Secondary School, Trichy</h3>
+        <p class="tlco">Higher Secondary Certificate (HSC)</p>
+        <span class="tlsc">84%</span>
+      </div>
+    </div>
+    <div class="tli">
+      <div class="tldot"></div>
+      <div class="glass tlc">
+        <p class="tly">2019</p>
+        <h3 class="tli2">BHEL Matriculation Higher Secondary School, Trichy</h3>
+        <p class="tlco">Secondary School Leaving Certificate (SSLC)</p>
+        <span class="tlsc">80.8%</span>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+  <div class="fi">
+    <span class="stag">// 05. achievements</span>
+    <h2 class="section-title">My <span>Achievements</span></h2>
+    <div class="divider"></div>
+  </div>
+  <div class="achg fi">
+    <div class="glass ach">
+      <div class="achi"><svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M12 15c-3 0-5-2-5-5V5h10v5c0 3-2 5-5 5z"/><path d="M8.21 15.89A7 7 0 0112 17a7 7 0 013.79-1.11M12 15v2"/><path d="M7 22h10M9 19h6"/></svg></div>
+      <div><h4 class="acht">ICACVNS 2025 – Research Paper</h4><p class="achd">Presented a research paper on "Smart Shopping Cart" at the ICACVNS 2025 International Conference.</p></div>
+    </div>
+    <div class="glass ach">
+      <div class="achi"><svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 014 4v14a3 3 0 00-3-3H2z"/><path d="M22 3h-6a4 4 0 00-4 4v14a3 3 0 013-3h7z"/></svg></div>
+      <div><h4 class="acht">Bionic Eye – KIOT</h4><p class="achd">Presented a paper on "Bionic Eye" at Knowledge Institute of Technology.</p></div>
+    </div>
+    <div class="glass ach">
+      <div class="achi"><svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg></div>
+      <div><h4 class="acht">Floating Photovoltaic – Anna University</h4><p class="achd">Presented a paper on "Floating Photovoltaic" at Anna University (BIT Campus).</p></div>
+    </div>
+  </div>
+</section>
+ 
+<!-- CONTACT -->
+<section id="contact">
+  <div class="fi">
+    <span class="stag">// 06. contact</span>
+    <h2 class="section-title">Get In <span>Touch</span></h2>
+    <div class="divider"></div>
+  </div>
+  <div class="cg fi">
+    <div class="cdet">
+      <div class="glass citem">
+        <div class="cico"><svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <div><p class="clbl">Location</p><p class="cval">Tamil Nadu, India</p></div>
+      </div>
+      <a href="mailto:anandhavadhani24@gmail.com" class="glass citem" style="cursor:pointer;">
+        <div class="cico"><svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg></div>
+        <div><p class="clbl">Email</p><p class="cval">anandhavadhani24@gmail.com</p></div>
+      </a>
+      <a href="https://linkedin.com/in/anandha-vadhani-200359226" target="_blank" class="glass citem" style="cursor:pointer;">
+        <div class="cico"><svg fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></div>
+        <div><p class="clbl">LinkedIn</p><p class="cval">anandha-vadhani-200359226</p></div>
+      </a>
+    </div>
+    <div class="glass cform">
+      <h3 style="font-family:var(--font-d);font-size:1.35rem;font-weight:700;margin-bottom:.4rem;">Send a Message</h3>
+      <div class="fg"><label for="fn">Full Name *</label><input type="text" id="fn" placeholder="Your name"/><span class="ferr" id="fn-e">Please enter your name.</span></div>
+      <div class="fg"><label for="fe">Email *</label><input type="email" id="fe" placeholder="your@email.com"/><span class="ferr" id="fe-e">Please enter a valid email.</span></div>
+      <div class="fg"><label for="fs">Subject *</label><input type="text" id="fs" placeholder="Subject"/><span class="ferr" id="fs-e">Please enter a subject.</span></div>
+      <div class="fg"><label for="fm">Message *</label><textarea id="fm" rows="4" placeholder="Your message here..."></textarea><span class="ferr" id="fm-e">Please enter a message.</span></div>
+      <button class="btn-p" onclick="sendMsg()" style="width:100%;padding:.95rem;">Send Message</button>
+      <div class="smsg" id="smsg">✅ message_sent → Thank you! I'll get back to you soon.</div>
+    </div>
+  </div>
+</section>
+ 
+<footer><p>crafted_with_passion by <span>Anandha Vadhani M</span> · 2025</p></footer>
+ 
+<button id="stb" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+  <svg fill="none" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
+</button>
+ 
+<!-- JavaScript -->
+<script src="index.js"></script>
+</body>
+</html>
